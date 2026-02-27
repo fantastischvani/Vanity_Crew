@@ -3,8 +3,8 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'ACM IIIT Pune',
-  description: 'The official website of the ACM Student Chapter at IIIT Pune.',
+  title: 'Vanity Crew — IIIT Pune',
+  description: 'Vanity Crew — the official dance crew of IIIT Pune.',
 };
 
 export default function RootLayout({

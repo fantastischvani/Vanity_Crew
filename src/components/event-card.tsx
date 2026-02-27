@@ -88,7 +88,7 @@ export function EventCard({ event }: { event: Event }) {
                         <Button
                             variant="secondary"
                             className="w-full"
-                            onClick={() => window.location.href = `/events/view/?id=${event.id}`}
+                            onClick={() => setIsModalOpen(true)}
                         >
                             Know More
                         </Button>

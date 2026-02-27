@@ -29,10 +29,10 @@ export const LoadingScreen = () => {
             </div>
 
             <h2 className="text-2xl font-bold font-headline animate-bounce text-primary mb-2">
-                ACM IIIT Pune
+                Vanity Crew — IIIT Pune
             </h2>
             <p className="text-muted-foreground animate-pulse">
-                Loading amazing things...
+                Grooving into position...
             </p>
         </div>
     );

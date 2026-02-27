@@ -139,7 +139,7 @@ export default function AdminPage() {
         } else {
             // Set defaults if nothing found
             setAboutTitle('About Us');
-            setAboutContent("ACM, the world's largest educational and scientific computing society...");
+            setAboutContent("Vanity Crew is the dance crew of IIIT Pune. We organize rehearsals, performances and workshops to grow dance culture on campus, perform flash mobs, and have performed at various campus and external occasions including cultural fests and competitions.");
             setMembershipTitle('Become a Member');
         }
     }
@@ -489,7 +489,7 @@ export default function AdminPage() {
                 <Tabs defaultValue="events" className="space-y-4">
                     <TabsList>
                         <TabsTrigger value="events">Events</TabsTrigger>
-                        <TabsTrigger value="team">Team</TabsTrigger>
+                        <TabsTrigger value="team">Crew</TabsTrigger>
                         <TabsTrigger value="about">About</TabsTrigger>
                         <TabsTrigger value="faqs">FAQs</TabsTrigger>
                     </TabsList>

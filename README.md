@@ -1,14 +1,16 @@
-# IIITP ACM SIGCHI Student Chapter Website 🚀
+# Vanity Crew — IIIT Pune Website 🚀
 
-This is the official dynamic website for the IIITP ACM SIGCHI Student Chapter, built with Next.js and powered by Supabase.
+This is the official website for Vanity Crew (IIIT Pune), the college dance crew. Built with Next.js and powered by Supabase.
 
 ---
 
 ## ✨ Features
 
 *   **Dynamic Events**: Add, edit, and remove events instantly via the Admin Panel.
-*   **Team Management**: Update team members, roles, and profile pictures dynamically.
+*   **Static Galleries**: Pre-configured galleries for events like Flashmob, Republic Day, Shiv Jayanti, and Induction, loading automatically from the `public` directory.
+*   **Crew Management**: Update crew members, roles, and profile pictures dynamically.
 *   **Managed Content**: Change "About Us" text and "Membership" headings without code.
+*   **Smooth UX**: Interactive event cards linking directly to a visual Event Modal with an image carousel.
 *   **Static & Fast**: Designed for static hosting (cPanel/Apache) with `output: 'export'`.
 *   **Smart Caching**: In-memory caching ensures instant navigation while minimizing database API calls.
 *   **Secure**: Protected by Supabase Row Level Security (RLS) policies.
@@ -18,7 +20,7 @@ This is the official dynamic website for the IIITP ACM SIGCHI Student Chapter, b
 ## 🛠️ Tech Stack
 
 *   **Frontend**: Next.js 15 (React 19), TailwindCSS, Lucide Icons.
-*   **Database**: Supabase (PostgreSQL) for Events, Team, FAQs, and Site Config.
+*   **Database**: Supabase (PostgreSQL) for Events, Crew, FAQs, and Site Config.
 *   **Storage**: Supabase Storage for managing images.
 *   **Hosting**: Any Static Host (e.g., A2 Hosting, Hostinger, GitHub Pages) via Apache/LiteSpeed.
 
@@ -46,7 +48,7 @@ Ensure your Supabase keys are correctly set in `src/lib/supabaseConfig.ts`.
 
 The site relies on 4 main tables in Supabase:
 1.  **`events`**: Stores event details, dates, and gallery links.
-2.  **`team_members`**: Stores team profiles, roles, and ordering (`order_index`).
+2.  **`team_members`**: Stores crew profiles, roles, and ordering (`order_index`).
 3.  **`membership_faqs`**: Stores FAQ questions, answers, and links.
 4.  **`about_info`**: Stores the "About Description" and "Membership Heading".
 
@@ -61,7 +63,7 @@ Access the dashboard at: http://localhost:3000/admin
 *   **Login**: Uses Supabase Auth (Email/Password).
 *   **Capabilities**:
     *   **Events Tab**: Create upcoming events, mark past events, upload covers.
-    *   **Team Tab**: Add members, upload photos, reorder them manually.
+    *   **Crew Tab**: Add members, upload photos, reorder them manually.
     *   **About Tab**: Edit section titles and descriptions.
     *   **FAQs Tab**: Manage common questions and add external links.
 
@@ -98,4 +100,12 @@ This generates an `out` folder containing all HTML/CSS/JS files.
 5.  Open a Pull Request.
 
 ---
-&copy; 2026 ACM IIIT Pune. All rights reserved.
+
+## **Contact**
+
+- Email: vanitycrew@iiitp.ac.in
+- Instagram: https://www.instagram.com/vanity_crew_iiitp
+
+---
+
+&copy; 2026 Vanity Crew, IIIT Pune. All rights reserved.

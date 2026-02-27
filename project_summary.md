@@ -1,6 +1,6 @@
-# ACM IIIT Pune Website Migration - Executive Summary
+# Vanity Crew — IIIT Pune Website - Executive Summary
 
-This document summarizes the transition of the ACM IIIT Pune website from a static, hardcoded Next.js site to a fully dynamic, database-driven application hosted on cPanel.
+This document summarizes the transition of the Vanity Crew (IIIT Pune) website from a static, hardcoded Next.js site to a fully dynamic, database-driven application.
 
 ## 🛠️ Key Changes & Features
 
@@ -8,7 +8,7 @@ This document summarizes the transition of the ACM IIIT Pune website from a stat
 | :--- | :--- | :--- |
 | **Data Source** | Hardcoded JSON/TS files | **Supabase Database** (PostgreSQL) |
 | **Management** | Developer required (Code edits) | **Admin Panel** (GUI for non-coders) |
-| **Images** | Local folder (`public/team`) | **Supabase Storage** (CDN Cloud) |
+| **Images** | Local folder (`public/crew`) | **Supabase Storage** (CDN Cloud) |
 | **Performance** | Basic Client Fetching | **Smart Caching** (Instant Navigation) |
 | **Hosting** | Netlify/Vercel oriented | **cPanel/Apache Optimized** |
 
@@ -42,9 +42,9 @@ This document summarizes the transition of the ACM IIIT Pune website from a stat
     *   Added strict input validation (dates, image checks) in the Admin UI to prevent bad data entry.
 
 ### 5. Dynamic Content Scalability
-*   **The Issue**: Adding a new "FAQ" or "Team Member" required code changes.
+*   **The Issue**: Adding a new "FAQ" or "Crew Member" required code changes.
 *   **The Fix**:
-    *   Created `team_members`, `about_info`, and `membership_faqs` tables.
+    *   Created `team_members` (stores crew profiles), `about_info`, and `membership_faqs` tables.
     *   Built a **Tabbed Admin Dashboard** to manage all these assets in one place.
     *   The frontend now loops through whatever is in the database, meaning the site scales infinitely without developer intervention.
 
@@ -60,3 +60,13 @@ The site is **Production Ready**.
 *   Build Command: `sudo npm run build`
 *   Output Directory: `out/`
 *   Hosting Requirement: Any static host (Apache/Nginx/cPanel) with the provided `.htaccess`.
+
+---
+
+## **Contact**
+
+- Email: vanitycrew@iiitp.ac.in
+- Instagram: https://www.instagram.com/vanity_crew_iiitp
+
+---
+

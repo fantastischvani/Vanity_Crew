@@ -77,11 +77,10 @@ on storage.objects for delete
 to authenticated
 using (bucket_id = 'event-images');
 
--- Create About Info Table (Singleton)
 create table public.about_info (
   id int primary key default 1 check (id = 1),
   title text not null default 'About Us',
-  content text not null default 'ACM, the world''s largest educational and scientific computing society, delivers resources that advance computing as a science and a profession. The IIIT Pune ACM Student Chapter is a hub for students passionate about computer science. We organize a variety of events, including coding competitions, workshops, and tech talks, to foster a vibrant tech culture on campus and provide a platform for students to learn, innovate, and network.'
+  content text not null default 'Vanity Crew is the dance crew of IIIT Pune. We foster a welcoming space for dancers of all levels, organize rehearsals, performances and workshops to grow dance culture on campus, perform flash mobs, and have performed at various campus and external occasions including cultural fests and competitions.'
 ) tablespace pg_default;
 
 -- Enable RLS for about_info
